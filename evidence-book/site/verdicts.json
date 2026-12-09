@@ -44,7 +44,7 @@
       "id": "ch2",
       "title": "Ch. 2 · Origins of the Book of Mormon",
       "pages": "23–37",
-      "status": "pending"
+      "status": "sorted"
     },
     {
       "id": "ch3",
@@ -608,6 +608,375 @@
           "title": "Changes in the King James Version",
           "url": "https://www.bible-researcher.com/canon10.html",
           "publisher": "Bible Research"
+        }
+      ]
+    },
+    {
+      "id": "2.1",
+      "section": "ch2",
+      "page": "23",
+      "claim": "President Ezra Taft Benson taught that the whole Church stands or falls with the truthfulness of the Book of Mormon, as an arch crumbles without its keystone.",
+      "sources": [
+        {
+          "cite": "Ezra Taft Benson, \"The Book of Mormon—Keystone of Our Religion,\" Oct. 1986 General Conference",
+          "check": "verified",
+          "note": "The book prints his name as \"Ezra T. Benson\"."
+        }
+      ],
+      "verdict": "consider",
+      "summary": "An accurate quote from a Church president, again setting the stakes himself.",
+      "why": "Like Holland's statement in Chapter 1, this is the Church's own framing, so it's fair to start from it.",
+      "evidence": [
+        {
+          "title": "\"The Book of Mormon—Keystone of Our Religion,\" Ensign, Nov. 1986",
+          "url": "https://www.churchofjesuschrist.org/study/ensign/1986/11/the-book-of-mormon-keystone-of-our-religion?lang=eng",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "section": "ch2",
+      "page": "23",
+      "claim": "Joseph Smith said that \"by the power of God\" he translated the Book of Mormon from hieroglyphics as an \"unlearned youth.\"",
+      "sources": [
+        {
+          "cite": "Teachings of Presidents of the Church: Joseph Smith, p. 60",
+          "check": "verified",
+          "note": "From his letter to James Arlington Bennet, 13 Nov. 1843."
+        }
+      ],
+      "verdict": "consider",
+      "summary": "A real statement of Joseph Smith's own claim about the translation.",
+      "why": "The quote is accurate. It records what Joseph claimed; whether the claim is true is what the rest of the chapter argues about.",
+      "evidence": [
+        {
+          "title": "Letter to James Arlington Bennet, 13 November 1843",
+          "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-james-arlington-bennet-13-november-1843-as-published-in-new-york-commercial-advertiser/",
+          "publisher": "Joseph Smith Papers"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "section": "ch2",
+      "page": "23–24",
+      "claim": "LDS leaders argue that no unlearned farm boy could have produced the Book of Mormon; Holland said creating it \"out of whole cloth\" would be a greater miracle than translating it.",
+      "sources": [
+        {
+          "cite": "Anthony Sweat, Mormons: An Open Book, p. 116 (quoting Jeffrey R. Holland)",
+          "check": "partial",
+          "note": "Holland makes the \"out of whole cloth\" argument in his Oct. 2009 talk \"Safety for the Soul\"; the exact sentence quoted was not located."
+        }
+      ],
+      "verdict": "consider",
+      "summary": "A real and common LDS argument, reported fairly.",
+      "why": "Church leaders do make this argument, and the book is right to test it. The book's counter-argument comes in the claims that follow.",
+      "evidence": [
+        {
+          "title": "Jeffrey R. Holland, \"Safety for the Soul,\" Oct. 2009 General Conference",
+          "url": "https://www.churchofjesuschrist.org/study/general-conference/2009/10/safety-for-the-soul?lang=eng",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "section": "ch2",
+      "page": "24",
+      "claim": "A Muslim pamphlet makes the same argument for the Qur'an: Muhammad was illiterate, so he couldn't have written it. The argument isn't unique to the Book of Mormon.",
+      "sources": [
+        {
+          "cite": "The Qur'an: The Final Revelation to Mankind (pamphlet, iisna.com)",
+          "check": "unchecked",
+          "note": "A non-LDS source, which contradicts the book's claim that every source is LDS-approved (see F4)."
+        }
+      ],
+      "verdict": "consider",
+      "summary": "A fair comparison. The same argument is made for other scriptures.",
+      "why": "Islamic tradition does describe Muhammad as unlettered and uses that to argue the Qur'an is divine. The comparison shows the \"he couldn't have written it\" argument can't settle the question on its own, because it's used for books that make conflicting claims.",
+      "evidence": []
+    },
+    {
+      "id": "2.5",
+      "section": "ch2",
+      "page": "25",
+      "claim": "Joseph Smith said the Lord commanded him not to retranslate the lost 116 pages, because enemies would alter them to make the new version look different.",
+      "sources": [
+        {
+          "cite": "Teachings of Presidents of the Church: Joseph Smith, p. 63",
+          "check": "verified",
+          "note": "Matches Doctrine and Covenants 10:10–30."
+        }
+      ],
+      "verdict": "consider",
+      "summary": "Accurate. This is the explanation in Doctrine and Covenants 10.",
+      "why": "D&C 10 says the pages would be altered and the retranslation used to claim Joseph couldn't reproduce his own work. It instructs him to translate the small plates of Nephi instead, which cover the same period (D&C 10:38–45).",
+      "evidence": [
+        {
+          "title": "Doctrine and Covenants 10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/10?lang=eng",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints"
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "section": "ch2",
+      "page": "25–28",
+      "claim": "Joseph didn't retranslate the 116 pages because he was composing, not translating, and couldn't reproduce his own story word for word.",
+      "sources": [
+        {
+          "cite": "Author's reasoning",
+          "check": "personal",
+          "note": "Presented as a hypothesis (\"hypothetically of course\")."
+        }
+      ],
+      "verdict": "opinion",
+      "summary": "A hypothesis. It fits the facts, but so does the Church's explanation.",
+      "why": "Both explanations fit what happened: no retranslation, and replacement material from the small plates. The book's alternative is reasonable to raise, but nothing in the chapter shows it is the true one. The book's added arguments (a retranslation would have set a \"legal precedent\" or shamed the thieves) are speculation.",
+      "evidence": [
+        {
+          "title": "Doctrine and Covenants 10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/10?lang=eng",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints"
+        }
+      ]
+    },
+    {
+      "id": "2.7",
+      "section": "ch2",
+      "page": "27",
+      "claim": "Joseph had about nine years (1820–1829) to prepare the story, so producing the book in about 65 working days isn't remarkable.",
+      "sources": [
+        {
+          "cite": "Anthony Sweat, Mormons: An Open Book, p. 115",
+          "check": "partial",
+          "note": "The 65 working days figure comes from John W. Welch's research. The quoted passage calls Joseph a \"twenty-one-year-old\"; he was 23 in 1829."
+        }
+      ],
+      "verdict": "opinion",
+      "summary": "The 65-day figure is real; the claim that he prepared for years is speculation.",
+      "why": "Welch's research supports roughly 60–65 working days in April–June 1829. The book offers no evidence that Joseph spent years preparing notes, and the witnesses describe him dictating with his face in a hat and no notes or manuscript in view (Chapter 4 quotes Emma: \"nothing between us\"). The suggestion is possible but unsupported.",
+      "evidence": [
+        {
+          "title": "John W. Welch, \"Timing the Translation of the Book of Mormon\"",
+          "url": "https://byustudies.byu.edu/article/timing-the-translation-of-the-book-of-mormon-days-and-hours-never-to-be-forgotten",
+          "publisher": "BYU Studies"
+        },
+        {
+          "title": "\"Book of Mormon Translation\" (Gospel Topics Essay)",
+          "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-translation?lang=eng",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints"
+        }
+      ]
+    },
+    {
+      "id": "2.8",
+      "section": "ch2",
+      "page": "27–28",
+      "claim": "Stephen King regularly writes 600-page manuscripts in three months, and L. Ron Hubbard founded a religion from his writing, so a writer founding a religion is nothing new.",
+      "sources": [
+        {
+          "cite": "None given",
+          "check": "uncited",
+          "note": ""
+        }
+      ],
+      "verdict": "opinion",
+      "summary": "A comparison, not evidence about the Book of Mormon.",
+      "why": "In On Writing (2000), King says a first draft should take about three months. But King had years of schooling and a long writing career, and he worked from drafts he could revise, while the witnesses describe a single dictated draft. Hubbard did found Scientology on his writings. Either way, comparisons show what is possible, not what happened in this case.",
+      "evidence": []
+    },
+    {
+      "id": "2.9",
+      "section": "ch2",
+      "page": "29–30",
+      "claim": "1 Nephi 1–2 reads like a summary of the lost Book of Lehi, added after the pages were lost so readers could catch up.",
+      "sources": [
+        {
+          "cite": "Author's reasoning",
+          "check": "personal",
+          "note": ""
+        }
+      ],
+      "verdict": "opinion",
+      "summary": "An interpretation the text itself explains differently.",
+      "why": "Nephi says at the start that he is abridging his father's record (1 Nephi 1:16–17), so a summary of Lehi's story is what the text says it is. Research on the manuscripts also indicates that after the loss Joseph resumed at Mosiah, not 1 Nephi, and the small plates (1 Nephi onward) were translated last, in June 1829. That doesn't fit the picture of Joseph being forced to \"start over from scratch\" with a recap.",
+      "evidence": [
+        {
+          "title": "1 Nephi 1:16–17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=eng&id=p16-p17#p16",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints"
+        },
+        {
+          "title": "John W. Welch, \"Timing the Translation of the Book of Mormon\"",
+          "url": "https://byustudies.byu.edu/article/timing-the-translation-of-the-book-of-mormon-days-and-hours-never-to-be-forgotten",
+          "publisher": "BYU Studies"
+        }
+      ]
+    },
+    {
+      "id": "2.10",
+      "section": "ch2",
+      "page": "30–32",
+      "claim": "2 Nephi 12–24 copies Isaiah 2–14 almost word for word from the King James Bible.",
+      "sources": [
+        {
+          "cite": "Isaiah 2–14 vs. 2 Nephi 12–24 (side-by-side quotations)",
+          "check": "verified",
+          "note": ""
+        }
+      ],
+      "verdict": "consider",
+      "summary": "True, and LDS scholars acknowledge it.",
+      "why": "The Book of Mormon says Nephi copied Isaiah from the brass plates (2 Nephi 11:8). The real question is why the English matches the 1611 King James wording so closely; see 2.12.",
+      "evidence": [
+        {
+          "title": "Isaiah Variants in the Book of Mormon",
+          "url": "https://rsc.byu.edu/isaiah-prophets/isaiah-variants-book-mormon",
+          "publisher": "BYU Religious Studies Center"
+        }
+      ]
+    },
+    {
+      "id": "2.11",
+      "section": "ch2",
+      "page": "32",
+      "claim": "Malachi couldn't have been on the brass plates because he wrote after Lehi left Jerusalem.",
+      "sources": [
+        {
+          "cite": "Malachi 3:1 vs. 3 Nephi 24:1",
+          "check": "verified",
+          "note": ""
+        }
+      ],
+      "verdict": "wrong",
+      "summary": "The Book of Mormon agrees, and says Jesus gave it to them.",
+      "why": "Malachi did write well after 600 BC. But the Book of Mormon never claims Malachi was on the brass plates. In 3 Nephi 24:1 Jesus commands them to write \"the words which the Father had given unto Malachi,\" and in 3 Nephi 26:2 he says: \"These scriptures, which ye had not with you, the Father commanded that I should give unto you.\" So this is not an inconsistency. The fair question that remains is why Jesus's quotation matches the King James wording (see 2.12).",
+      "evidence": [
+        {
+          "title": "3 Nephi 26:2",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/26?lang=eng&id=p2#p2",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints"
+        }
+      ]
+    },
+    {
+      "id": "2.12",
+      "section": "ch2",
+      "page": "32–34",
+      "claim": "Two independent translations of the same text would never produce identical wording, so the identical King James passages prove the Book of Mormon copied the KJV.",
+      "sources": [
+        {
+          "cite": "Author's reasoning; translation comparisons (The Count of Monte Cristo)",
+          "check": "personal",
+          "note": ""
+        }
+      ],
+      "verdict": "consider",
+      "summary": "The dependence on the KJV is real and widely acknowledged.",
+      "why": "Independent translations almost never match word for word, and the Book of Mormon's biblical passages match the KJV for long stretches, including its archaic wording. LDS scholars accept the dependence but explain it differently: that the translation deliberately used KJV language where the texts matched. Whether that explanation works is the real debate, but the textual fact is solid.",
+      "evidence": [
+        {
+          "title": "Isaiah Variants in the Book of Mormon",
+          "url": "https://rsc.byu.edu/isaiah-prophets/isaiah-variants-book-mormon",
+          "publisher": "BYU Religious Studies Center"
+        },
+        {
+          "title": "Royal Skousen, The Book of Mormon: The Earliest Text (Yale, 2nd ed. 2022), introduction",
+          "url": "",
+          "publisher": "Yale University Press"
+        }
+      ]
+    },
+    {
+      "id": "2.13",
+      "section": "ch2",
+      "page": "34–35",
+      "claim": "Words the KJV translators added in italics appear in the Book of Mormon as if they were scripture, which proves Joseph copied from a KJV.",
+      "sources": [
+        {
+          "cite": "Isaiah 9:1 / 2 Nephi 19:1; Malachi 3:10 / 3 Nephi 24:10",
+          "check": "verified",
+          "note": "Note: the \"Italics in Biblical Text\" note he describes is in the LDS edition of the KJV, not every KJV."
+        }
+      ],
+      "verdict": "consider",
+      "summary": "A real pattern scholars have studied in detail, on both sides.",
+      "why": "Italicized KJV words do appear in the Book of Mormon. Scholars also found the Book of Mormon changes or drops italicized words at an unusually high rate: David Wright found 22–38% of the differences in its Isaiah chapters involve KJV italics. Critics (Wright, Stan Larson) read this as someone editing a KJV. LDS scholars offer other explanations. Either way, the evidence points to a close relationship with the KJV, so this is worth weighing.",
+      "evidence": [
+        {
+          "title": "KJV italicized text in the Book of Mormon",
+          "url": "https://www.fairlatterdaysaints.org/answers/Book_of_Mormon/Translation/Method/Mainly_italics_altered",
+          "publisher": "FAIR"
+        },
+        {
+          "title": "Isaiah Variants in the Book of Mormon",
+          "url": "https://rsc.byu.edu/isaiah-prophets/isaiah-variants-book-mormon",
+          "publisher": "BYU Religious Studies Center"
+        }
+      ]
+    },
+    {
+      "id": "2.14",
+      "section": "ch2",
+      "page": "36",
+      "claim": "Skousen counts 36 Book of Mormon passages quoting the KJV with 16+ identical words, plus 58 more with 7–15.",
+      "sources": [
+        {
+          "cite": "Skousen, The Earliest Text, p. xxi",
+          "check": "unchecked",
+          "note": "The second edition (2022) has a new introduction; these counts were not checked against it."
+        }
+      ],
+      "verdict": "consider",
+      "summary": "Consistent with Skousen's published work on KJV dependence.",
+      "why": "These counts come from the introduction to Skousen's edition. The broader point, that the Book of Mormon quotes the KJV at length, is not in dispute.",
+      "evidence": []
+    },
+    {
+      "id": "2.15",
+      "section": "ch2",
+      "page": "36",
+      "claim": "Counting looser borrowings, there are likely \"high hundreds or low thousands\" of KJV quotations.",
+      "sources": [
+        {
+          "cite": "Author's estimate",
+          "check": "personal",
+          "note": "He says: \"if I had to guess.\""
+        }
+      ],
+      "verdict": "opinion",
+      "summary": "An admitted guess.",
+      "why": "No count or method is given.",
+      "evidence": []
+    },
+    {
+      "id": "2.16",
+      "section": "ch2",
+      "page": "36–37",
+      "claim": "Skousen concludes the Book of Mormon \"cannot be a literal translation\" but is a \"creative translation\", meaning it has no relation to any ancient manuscript and LDS scholars are moving away from the gold plates.",
+      "sources": [
+        {
+          "cite": "Skousen, The Earliest Text, p. xxii",
+          "check": "partial",
+          "note": "The quoted words are consistent with Skousen's position; the book's reading of them is not."
+        }
+      ],
+      "verdict": "wrong",
+      "summary": "The quote is real, but the book reverses what Skousen means.",
+      "why": "Skousen argues the English text was revealed to Joseph Smith word for word (\"tight control\") and that its English is Early Modern English, older than Joseph's own dialect. By \"creative and cultural translation\" he means the English wording, including the KJV quotations, was supplied in an English idiom rather than as a literal rendering of the plates. He does not say the content is made up or unrelated to an ancient record. The book's gloss, \"a nice way of saying a made-up translation,\" is the opposite of Skousen's conclusion. Skousen is a BYU professor emeritus of linguistics.",
+      "evidence": [
+        {
+          "title": "Royal Skousen, \"How Joseph Smith Translated the Book of Mormon: Evidence from the Original Manuscript,\" Journal of Book of Mormon Studies 7:1 (1998)",
+          "url": "https://scholarsarchive.byu.edu/jbms/vol7/iss1/4",
+          "publisher": "Journal of Book of Mormon Studies"
+        },
+        {
+          "title": "Skousen, \"Translating the Book of Mormon\" (PDF)",
+          "url": "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/skousen/2020-01-02/04_royal_skousen_translating_the_book_of_mormon_61-93.pdf",
+          "publisher": "Book of Mormon Central archive"
         }
       ]
     }
