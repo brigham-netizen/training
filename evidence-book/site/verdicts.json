@@ -1,0 +1,327 @@
+{
+  "book": {
+    "title": "Evidence: A Candid Examination of Mormon Beliefs",
+    "author": "Lex Andersen",
+    "publisher": "Freedom Ink Press",
+    "year": 2025,
+    "isbn": "9798311571951"
+  },
+  "verdicts": {
+    "wrong": {
+      "label": "Wrong",
+      "means": "The claim is contradicted by evidence, or its own cited source does not support it."
+    },
+    "opinion": {
+      "label": "Opinion",
+      "means": "A belief, inference or personal account that cannot be verified either way. Not a factual claim."
+    },
+    "consider": {
+      "label": "Worth considering",
+      "means": "The fact or source holds up. It is a real point, even where the conclusion drawn from it can be debated."
+    }
+  },
+  "sourceChecks": {
+    "verified": "Source located and it says what the book says",
+    "partial": "Source located; wording or page differs, or only part of the claim is supported",
+    "unchecked": "Source exists but this exact quote has not yet been checked against it",
+    "uncited": "The book gives no source for this",
+    "personal": "Personal statement; nothing to check"
+  },
+  "sections": [
+    { "id": "framing", "title": "Preface & Introduction", "pages": "3–10", "status": "sorted" },
+    { "id": "ch1", "title": "Ch. 1 · The Most Correct Book", "pages": "13–22", "status": "sorted" },
+    { "id": "ch2", "title": "Ch. 2 · Origins of the Book of Mormon", "pages": "23–37", "status": "pending" },
+    { "id": "ch3", "title": "Ch. 3 · Contradictions", "pages": "38–47", "status": "pending" },
+    { "id": "ch4", "title": "Ch. 4 · Additional Evidence", "pages": "48–67", "status": "pending" },
+    { "id": "ch5", "title": "Ch. 5 · The Real Joseph Smith", "pages": "68–89", "status": "pending" },
+    { "id": "ch6", "title": "Ch. 6 · Ezekiel's Two Sticks", "pages": "97–119", "status": "pending" },
+    { "id": "ch7", "title": "Ch. 7 · The Coming of Elijah", "pages": "120–142", "status": "pending" },
+    { "id": "ch8", "title": "Ch. 8 · Christ's Lost Sheep", "pages": "143–167", "status": "pending" },
+    { "id": "ch9", "title": "Ch. 9 · Christ's Other Sheep", "pages": "168–183", "status": "pending" },
+    { "id": "ch10", "title": "Ch. 10 · The Fullness of Times", "pages": "184–202", "status": "pending" },
+    { "id": "ch11", "title": "Ch. 11 · Water Baptism", "pages": "203–232", "status": "pending" },
+    { "id": "ch12", "title": "Ch. 12 · Baptism for the Dead", "pages": "233–257", "status": "pending" },
+    { "id": "ch13", "title": "Ch. 13 · The Priesthood", "pages": "258–280", "status": "pending" },
+    { "id": "ch14", "title": "Ch. 14 · The Godhead", "pages": "281–302", "status": "pending" },
+    { "id": "ch15", "title": "Ch. 15 · Predestinate Children of God", "pages": "303–333", "status": "pending" },
+    { "id": "ch16", "title": "Ch. 16 · Final Gathering of Israel", "pages": "334–360", "status": "pending" },
+    { "id": "ch17", "title": "Ch. 17 · The Third Heaven", "pages": "361–380", "status": "pending" },
+    { "id": "ch18", "title": "Ch. 18 · The Restoration Claim", "pages": "382–386", "status": "pending" },
+    { "id": "ch19", "title": "Ch. 19 · The LDS Church in Perspective", "pages": "388–396", "status": "pending" },
+    { "id": "ch20", "title": "Ch. 20–21 · Salvation & What's Next", "pages": "397–414", "status": "pending" },
+    { "id": "ch22", "title": "Ch. 22–26 · Dreams & Visions", "pages": "416–444", "status": "pending" }
+  ],
+  "claims": [
+    {
+      "id": "F1",
+      "section": "framing",
+      "page": "3",
+      "claim": "After years of unanswered prayer, the author received an undeniable revelation at age 26 that the LDS Church is not true.",
+      "sources": [
+        { "cite": "Author's personal testimony", "check": "personal", "note": "" }
+      ],
+      "verdict": "opinion",
+      "summary": "A personal religious experience. It can't be confirmed or disproved.",
+      "why": "The book opens on this experience and says the later research only confirmed it. Readers should know the conclusion came first and the evidence was gathered afterward to support it. That doesn't make the evidence wrong, but each piece has to stand on its own.",
+      "evidence": []
+    },
+    {
+      "id": "F2",
+      "section": "framing",
+      "page": "5",
+      "claim": "Every penny the book earns will be given to charity.",
+      "sources": [
+        { "cite": "Author's statement", "check": "personal", "note": "No charity or reporting is named." }
+      ],
+      "verdict": "opinion",
+      "summary": "A stated intention with nothing named that could be checked.",
+      "why": "No charity, percentage or public accounting is given, so there is nothing to verify.",
+      "evidence": []
+    },
+    {
+      "id": "F3",
+      "section": "framing",
+      "page": "5",
+      "claim": "The book is not meant to pull members away from the LDS Church, but to strengthen them.",
+      "sources": [
+        { "cite": "Author's statement", "check": "personal", "note": "" }
+      ],
+      "verdict": "opinion",
+      "summary": "A statement of intent. Readers can compare it with the book's content.",
+      "why": "Later chapters call the Church founded \"by Satan, through Joseph Smith\" (p. 394) and call Joseph Smith a \"sexual predator\" (p. 83), while also urging readers to stay and reform it. Whether that fits \"not pulling members away\" is for the reader to judge.",
+      "evidence": []
+    },
+    {
+      "id": "F4",
+      "section": "framing",
+      "page": "8",
+      "claim": "\"Every source in this book is LDS Church approved.\"",
+      "sources": [
+        { "cite": "Author's statement", "check": "personal", "note": "Checked against the book's own References list." }
+      ],
+      "verdict": "wrong",
+      "summary": "The book's own reference list includes several non-LDS sources.",
+      "why": "The References section cites New Unger's Bible Dictionary (an evangelical reference work), Raymond McNair's America and Britain in Prophecy (Worldwide Church of God), D. D. Luckenbill's Ancient Records of Assyria and Babylonia (University of Chicago), Nadav Na'aman's article in Tel Aviv (an Israeli archaeology journal) and a Muslim Qur'an pamphlet. It also relies on Bruce R. McConkie's Mormon Doctrine and the Journal of Discourses, which are LDS works but not official Church doctrine. Most of the Part One historical sources are LDS, so the claim holds for much of the history chapters, just not for the book as a whole.",
+      "evidence": [
+        { "title": "The book's References: Ch. 8 notes 5, 6, 9, 10 and 12–17; Ch. 2 note 4; Ch. 5 note 30; Ch. 14 note 13", "url": "", "publisher": "Evidence, pp. 445–465" }
+      ]
+    },
+    {
+      "id": "F5",
+      "section": "framing",
+      "page": "8",
+      "claim": "The author is a poorly educated man; the historical evidence comes from qualified professionals and he only comments on it.",
+      "sources": [
+        { "cite": "Author's statement", "check": "personal", "note": "" }
+      ],
+      "verdict": "opinion",
+      "summary": "A self-description. It sets expectations for how the evidence is handled.",
+      "why": "It's fair as a disclaimer. The quoted professionals (Skousen, Bushman) are real and mostly quoted accurately. But many of the book's conclusions go well beyond what those scholars concluded. Both Skousen and Bushman remain believing Latter-day Saints.",
+      "evidence": []
+    },
+    {
+      "id": "F6",
+      "section": "framing",
+      "page": "12",
+      "claim": "\"Spirit chills\" felt while reading are God confirming the message.",
+      "sources": [
+        { "cite": "Author's personal belief", "check": "personal", "note": "" }
+      ],
+      "verdict": "opinion",
+      "summary": "A religious belief about how God communicates. Not testable.",
+      "why": "Worth noting that this is the same kind of feeling-based confirmation the book criticizes elsewhere, when Latter-day Saints treat spiritual feelings as proof of their Church.",
+      "evidence": []
+    },
+    {
+      "id": "1.1",
+      "section": "ch1",
+      "page": "13",
+      "claim": "Elder Jeffrey R. Holland said everything in the Church rises and falls on the truthfulness of the Book of Mormon.",
+      "sources": [
+        { "cite": "Jeffrey R. Holland, \"True or False,\" New Era (1995)", "check": "partial", "note": "Article confirmed (New Era, June 1995). At least one quotation of it reads \"rises or falls\", not \"rises and falls\". Check the original wording." }
+      ],
+      "verdict": "consider",
+      "summary": "A real quote from a current apostle. The Church itself sets the stakes this high.",
+      "why": "This is the Church's own framing, not an outside attack, so it's a fair starting point. The small wording difference doesn't change the meaning.",
+      "evidence": [
+        { "title": "\"True or False,\" New Era, June 1995", "url": "https://www.churchofjesuschrist.org/study/new-era/1995/06/true-or-false", "publisher": "The Church of Jesus Christ of Latter-day Saints" }
+      ]
+    },
+    {
+      "id": "1.2",
+      "section": "ch1",
+      "page": "13",
+      "claim": "Joseph Smith said the Book of Mormon is \"the most correct of any book on earth, and the keystone of our religion.\"",
+      "sources": [
+        { "cite": "Teachings of Presidents of the Church: Joseph Smith, p. 64", "check": "verified", "note": "Statement dated 28 Nov. 1841, recorded in Wilford Woodruff's journal." },
+        { "cite": "Anthony Sweat, Mormons: An Open Book, p. 116", "check": "unchecked", "note": "" }
+      ],
+      "verdict": "consider",
+      "summary": "The statement is real. What \"correct\" meant is the open question.",
+      "why": "The quote comes from Wilford Woodruff's journal, likely his summary rather than Joseph Smith's exact words. Church sources have long said \"correct\" refers to the truth of its doctrine, not flawless spelling or grammar. The book argues against that reading (see 1.8).",
+      "evidence": [
+        { "title": "Remarks, 28 November 1841 (Wilford Woodruff journal)", "url": "https://www.josephsmithpapers.org/paper-summary/remarks-28-november-1841/", "publisher": "Joseph Smith Papers" },
+        { "title": "\"Why is the Book of Mormon the 'most correct of any book on earth'?\" Ensign, Aug. 1988", "url": "https://www.churchofjesuschrist.org/study/ensign/1988/08/i-have-a-question/why-is-the-book-of-mormon-the-most-correct-of-any-book-on-earth?lang=eng", "publisher": "The Church of Jesus Christ of Latter-day Saints" }
+      ]
+    },
+    {
+      "id": "1.3",
+      "section": "ch1",
+      "page": "14–15",
+      "claim": "The Church teaches that God did the translating in a way that removed any possibility of human error, so the text should contain zero errors.",
+      "sources": [
+        { "cite": "Royal Skousen, The Book of Mormon: The Earliest Text, p. xxv", "check": "partial", "note": "Skousen reports that some witnesses claimed letter-perfect transmission, then shows the manuscripts contradict that claim. It describes witness accounts, not Church doctrine." }
+      ],
+      "verdict": "wrong",
+      "summary": "The Book of Mormon itself, and the Church, say the text can contain human mistakes.",
+      "why": "The Book of Mormon's own title page says: \"if there are faults they are the mistakes of men.\" Joseph Smith personally made close to 1,000 changes for the 1837 edition, which the Church openly reports. So the premise that the Church claims an error-free text is not accurate. What is accurate: some early witnesses (David Whitmer, for example) described a letter-perfect process, and the surviving manuscripts show that didn't happen. That narrower point is worth considering.",
+      "evidence": [
+        { "title": "Book of Mormon title page (\"if there are faults they are the mistakes of men\")", "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/bofm-title?lang=eng", "publisher": "The Church of Jesus Christ of Latter-day Saints" },
+        { "title": "Changes to the Book of Mormon (Church History Topics)", "url": "https://www.churchofjesuschrist.org/study/history/topics/changes-to-the-book-of-mormon", "publisher": "The Church of Jesus Christ of Latter-day Saints" },
+        { "title": "Royal Skousen on the witnesses' letter-perfect claim", "url": "https://interpreterfoundation.org/?p=35771", "publisher": "Interpreter Foundation" }
+      ]
+    },
+    {
+      "id": "1.4",
+      "section": "ch1",
+      "page": "16–17",
+      "claim": "Alma 7:10 wrongly says Jesus would be born \"at Jerusalem\" when he was born in Bethlehem.",
+      "sources": [
+        { "cite": "Alma 7:9–10", "check": "verified", "note": "The verse reads \"at Jerusalem which is the land of our forefathers.\"" }
+      ],
+      "verdict": "wrong",
+      "summary": "Overstated. The verse says the land of Jerusalem, and Bethlehem was described as part of it.",
+      "why": "The book quotes the verse but treats it as naming the city. Bethlehem is about 6 miles from Jerusalem, and the Book of Mormon uses \"land of Jerusalem\" for the surrounding region elsewhere (e.g. 1 Nephi 3:9). A 14th-century BC Amarna letter (EA 290) from Jerusalem's ruler refers to \"a town of the land of Jerusalem, Bit-Lahmi\", widely read as Bethlehem. Counterpoint: the Amarna argument mostly comes from Latter-day Saint scholars, and critics still ask why a prophecy would not simply say Bethlehem, as Micah 5:2 does. It's a debated reading, not the clear-cut error the book presents.",
+      "evidence": [
+        { "title": "\"Why does the Book of Mormon say that Jesus would be born in Jerusalem?\" Ensign, Aug. 1984", "url": "https://www.churchofjesuschrist.org/study/ensign/1984/08/i-have-a-question/why-does-the-book-of-mormon-say-that-jesus-would-be-born-in-jerusalem?lang=eng", "publisher": "The Church of Jesus Christ of Latter-day Saints" },
+        { "title": "Why does the Book of Mormon talk about a \"land of Jerusalem\"? (KnoWhy #495)", "url": "https://scripturecentral.org/knowhy/why-does-the-book-of-mormon-talk-about-a-land-of-jerusalem", "publisher": "Scripture Central" },
+        { "title": "Jerusalem vs Bethlehem", "url": "https://fairlatterdaysaints.org/answers/Book_of_Mormon/Anachronisms/Biblical/Jerusalem_vs_Bethlehem", "publisher": "FAIR" }
+      ]
+    },
+    {
+      "id": "1.5",
+      "section": "ch1",
+      "page": "17",
+      "claim": "2 Nephi 12:9 adds \"not\" twice to Isaiah 2:9, reversing its meaning.",
+      "sources": [
+        { "cite": "Isaiah 2:8–9 vs. 2 Nephi 12:8–9", "check": "verified", "note": "The two texts differ exactly as the book shows." }
+      ],
+      "verdict": "consider",
+      "summary": "The difference is real and changes the meaning. Whether it's an error is the debate.",
+      "why": "Latter-day Saint scholars agree the added \"not\" reverses the KJV wording. They read it as a deliberate correction (people who will not humble themselves before God are not forgiven), not a mistake. The Joseph Smith Translation of Isaiah 2:9 reads differently again. The book's \"obvious mistake\" label is its interpretation, but the textual change itself is a fair point to raise.",
+      "evidence": [
+        { "title": "Five Important Texts That Help Us to Understand Isaiah", "url": "https://rsc.byu.edu/search-diligently-words-isaiah/five-important-texts-help-us-understand-isaiah", "publisher": "BYU Religious Studies Center" },
+        { "title": "From the Travail of His Soul He Shall See Light (KJV vs. 2 Nephi vs. JST comparison)", "url": "https://latterdaysaintmag.com/from-the-travail-of-his-soul-he-shall-see-light/", "publisher": "Latter-day Saint Magazine" }
+      ]
+    },
+    {
+      "id": "1.6",
+      "section": "ch1",
+      "page": "18",
+      "claim": "The Church has made roughly 4,000 changes to the Book of Mormon since the 1830 edition.",
+      "sources": [
+        { "cite": "None given", "check": "uncited", "note": "" }
+      ],
+      "verdict": "consider",
+      "summary": "About right. The usual figure is 3,913, most of them grammar and spelling.",
+      "why": "Jerald and Sandra Tanner's 1965 count found 3,913 changes between the 1830 and 1964 editions, not counting punctuation. The Tanners themselves noted most were grammar and spelling corrections. The Church openly acknowledges the edits and says they improved readability without changing doctrine. The book should have cited a source, but the number is in the right range.",
+      "evidence": [
+        { "title": "3,913 Changes in the Book of Mormon (introduction)", "url": "https://utlm.org/introduction-3913-changes/", "publisher": "Utah Lighthouse Ministry (Tanners)" },
+        { "title": "Changes to the Book of Mormon (Church History Topics)", "url": "https://www.churchofjesuschrist.org/study/history/topics/changes-to-the-book-of-mormon", "publisher": "The Church of Jesus Christ of Latter-day Saints" }
+      ]
+    },
+    {
+      "id": "1.7",
+      "section": "ch1",
+      "page": "18",
+      "claim": "BYU's Royal Skousen identified 256 significant wording changes and found that all 30 he analyzed in depth change the meaning.",
+      "sources": [
+        { "cite": "Skousen, \"Some Textual Changes for a Scholarly Study of the Book of Mormon,\" BYU Studies Quarterly 51:4 (2012), pp. 98–99", "check": "verified", "note": "The article runs pp. 99–117. The figures are accurate." }
+      ],
+      "verdict": "consider",
+      "summary": "Accurately reported from a BYU-published study.",
+      "why": "Skousen identifies 256 changes that affect meaning or the spelling of a name and discusses the 30 most significant. His own conclusion is that the earliest text is usually the better reading, an argument for restoring the original rather than evidence against the book. The facts themselves are solid.",
+      "evidence": [
+        { "title": "Some Textual Changes for a Scholarly Study of the Book of Mormon", "url": "https://scholarsarchive.byu.edu/byusq/vol51/iss4/8", "publisher": "BYU Studies Quarterly" }
+      ]
+    },
+    {
+      "id": "1.8",
+      "section": "ch1",
+      "page": "18–20",
+      "claim": "The Church's explanation that \"most correct\" means doctrinal truth, not grammar, fails because God was the translator and could have caught every error.",
+      "sources": [
+        { "cite": "Anthony Sweat, Mormons: An Open Book, p. 116", "check": "unchecked", "note": "The explanation quoted matches official Church statements (Ensign, Aug. 1988)." }
+      ],
+      "verdict": "opinion",
+      "summary": "A theological argument about what God would or wouldn't allow.",
+      "why": "The book fairly reports the Church's explanation, then rejects it on reasoning about God's nature. That reasoning can't be verified either way. It also rests on the premise in 1.3, which the Book of Mormon's own title page contradicts.",
+      "evidence": [
+        { "title": "\"Why is the Book of Mormon the 'most correct of any book on earth'?\" Ensign, Aug. 1988", "url": "https://www.churchofjesuschrist.org/study/ensign/1988/08/i-have-a-question/why-is-the-book-of-mormon-the-most-correct-of-any-book-on-earth?lang=eng", "publisher": "The Church of Jesus Christ of Latter-day Saints" }
+      ]
+    },
+    {
+      "id": "1.9",
+      "section": "ch1",
+      "page": "19",
+      "claim": "Skousen concludes the instrument did not stop errors: the original manuscript is \"full of misspellings\" and contains wrong words.",
+      "sources": [
+        { "cite": "Skousen, The Earliest Text, pp. xxiv–xxv", "check": "verified", "note": "Matches Skousen's published position." }
+      ],
+      "verdict": "consider",
+      "summary": "Accurate. Skousen says the manuscript evidence contradicts the witnesses' letter-perfect claim.",
+      "why": "Skousen argues the witnesses probably assumed perfection because Joseph sometimes spelled names out to the scribe. He still believes the text was revealed, word by word, to Joseph. The book reports the finding accurately but not Skousen's own conclusion.",
+      "evidence": [
+        { "title": "Royal Skousen on the witnesses' letter-perfect claim", "url": "https://interpreterfoundation.org/?p=35771", "publisher": "Interpreter Foundation" }
+      ]
+    },
+    {
+      "id": "1.10",
+      "section": "ch1",
+      "page": "20",
+      "claim": "Skousen found no textual evidence that later changes came by revelation; Joseph Smith's edits show \"all the signs of human editing\" and the Church has never claimed a revelatory source for them.",
+      "sources": [
+        { "cite": "Skousen, BYU Studies Quarterly 51:4 (2012), pp. 116–117", "check": "unchecked", "note": "Article confirmed; the quoted passage falls in its concluding pages." }
+      ],
+      "verdict": "consider",
+      "summary": "A real point from a BYU scholar about the later editing.",
+      "why": "This matches the Church's own description of the edits as editorial and grammatical. It shows the changes after 1830 were made by people. It does not, by itself, say anything about how the original text was produced.",
+      "evidence": [
+        { "title": "Some Textual Changes for a Scholarly Study of the Book of Mormon", "url": "https://scholarsarchive.byu.edu/byusq/vol51/iss4/8", "publisher": "BYU Studies Quarterly" },
+        { "title": "Changes to the Book of Mormon (Church History Topics)", "url": "https://www.churchofjesuschrist.org/study/history/topics/changes-to-the-book-of-mormon", "publisher": "The Church of Jesus Christ of Latter-day Saints" }
+      ]
+    },
+    {
+      "id": "1.11",
+      "section": "ch1",
+      "page": "21",
+      "claim": "Punctuation was added by the 1830 printer's typesetter, who was not a Church member.",
+      "sources": [
+        { "cite": "None given", "check": "uncited", "note": "" }
+      ],
+      "verdict": "consider",
+      "summary": "True. John H. Gilbert, a non-member, punctuated almost the whole book.",
+      "why": "Gilbert, chief compositor at E. B. Grandin's shop, said the manuscript had \"not a punctuation mark from beginning to end\" and that he punctuated it as he supposed the author intended. Church history sources confirm this, and the current text's punctuation still largely follows his.",
+      "evidence": [
+        { "title": "John H. Gilbert (biography)", "url": "https://www.josephsmithpapers.org/person/john-h-gilbert", "publisher": "Joseph Smith Papers" },
+        { "title": "The Book of Mormon from Manuscript to Press", "url": "https://history.churchofjesuschrist.org/content/museum/the-book-of-mormon-from-manuscript-to-press?lang=eng", "publisher": "Church History Museum" }
+      ]
+    },
+    {
+      "id": "1.12",
+      "section": "ch1",
+      "page": "21",
+      "claim": "If the 1611 King James translators could punctuate their work, a divinely aided translation should have been at least as good.",
+      "sources": [
+        { "cite": "Author's reasoning; 1 Corinthians 14:33", "check": "personal", "note": "" }
+      ],
+      "verdict": "opinion",
+      "summary": "An argument by comparison. The comparison itself is shakier than it looks.",
+      "why": "The KJV did not stay as printed in 1611. Later editions, especially Benjamin Blayney's 1769 Oxford edition (the text most people read today), made thousands of changes to spelling, punctuation and italics. So the KJV went through the same kind of human editing the book faults the Book of Mormon for.",
+      "evidence": [
+        { "title": "Blayney's account of the collation and revision of the Bible", "url": "https://cambridge.org/core/books/textual-history-of-the-king-james-bible/blayneys-account-of-the-collation-and-revision-of-the-bible/188CDCC7C3FDD45BA5B56836FCB4D718", "publisher": "David Norton, A Textual History of the King James Bible (Cambridge)" },
+        { "title": "Changes in the King James Version", "url": "https://www.bible-researcher.com/canon10.html", "publisher": "Bible Research" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorting the Evidence</title>
+<meta name="claude:search" content="A claim-by-claim fact-check ledger for the book Evidence: A Candid Examination of Mormon Beliefs. Each claim is sorted as Wrong, Opinion or Worth considering, with the book's own sources checked in a small table and a dropdown explaining the verdict with links to evidence. Filter by verdict or chapter and search the claims. Works like an annotated reviewer's ledger.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a careful reviewer's report, plain and exact
+   IDEA a fact-checker's ledger: each claim is an entry, sorted into one of three bins
+   PICTURE the sorting rail: every chapter as a row, its claims as coloured cells by verdict, unsorted chapters hatched
+   COLOUR white ground, near-black ink; red for wrong, slate for opinion, deep blue for worth considering
+   TYPE Source Serif 4 for titles and claims, Inter for everything else
+   LAYOUT title + tally across the top, rail full width beneath, then filters and the ledger in one column; phones stack the same order */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#15161a,#e9e9ec);--mute:light-dark(#5d616b,#9ea2ad);--line:light-dark(#e3e4e8,#262932);--panel:light-dark(#f5f6f8,#171a20);--wrong:light-dark(#c4122f,#ff5c6f);--opinion:light-dark(#6a6f7c,#a7acb8);--consider:light-dark(#1757a6,#6ea8ff);--pend:light-dark(#d7d9de,#2c303a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+h1{font:600 clamp(32px,5vw,48px)/1.05 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.lede{color:var(--mute);margin:0;max-width:62ch}
+.lede b{color:var(--ink);font-weight:600}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:24px 0 0}
+.t{border-top:4px solid var(--c);padding-top:8px}
+.t .n{font:600 clamp(30px,4vw,40px)/1 "Source Serif 4",Georgia,serif}
+.t .l{font-weight:600}
+.t .d{color:var(--mute);font-size:14px;line-height:1.4}
+.rail{margin-top:28px;border-top:1px solid var(--line)}
+.rrow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.5em;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px;cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;color:inherit;font-family:inherit}
+.rrow:hover .rn{text-decoration:underline}
+.rrow:focus-visible{outline:2px solid var(--consider);outline-offset:2px}
+.rn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cells{display:flex;flex-wrap:wrap;gap:3px}
+.cell{width:16px;height:16px;border-radius:3px;background:var(--c)}
+.pend{height:16px;width:100%;border-radius:3px;background:repeating-linear-gradient(135deg,var(--pend) 0 4px,transparent 4px 8px)}
+.rc{text-align:right;color:var(--mute);white-space:nowrap}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--consider);outline-offset:2px}
+select,input[type=search]{height:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:16px}
+input[type=search]{flex:1 1 14em}
+.count{color:var(--mute);font-size:14px;margin-left:auto;white-space:nowrap}
+.ledger{display:grid;gap:18px}
+.sec{font:600 22px/1.2 "Source Serif 4",Georgia,serif;margin:18px 0 0}
+.card{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:6px;padding:16px 18px;background:var(--bg)}
+.head{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--mute)}
+.pill{color:#fff;background:var(--c);font-weight:600;padding:2px 10px;border-radius:12px;font-size:13px}
+:root[data-theme=dark] .pill{color:#0f1115}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pill{color:#0f1115}}
+.claim{font:400 19px/1.4 "Source Serif 4",Georgia,serif;margin:8px 0 4px}
+.sum{margin:0 0 12px;font-weight:500}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mute);border-bottom:1px solid var(--line);padding:6px 8px}
+td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+td.ck{white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--k)}
+details{margin-top:12px;border-radius:6px;background:var(--panel)}
+summary{cursor:pointer;padding:10px 14px;font-weight:600;min-height:44px;display:flex;align-items:center}
+details>div{padding:0 14px 14px}
+details p{margin:0 0 10px;max-width:72ch}
+details ul{margin:0;padding-left:18px}
+details li{margin:4px 0}
+details li span{color:var(--mute);font-size:14px}
+a{color:var(--consider)}
+.empty{color:var(--mute);padding:24px 0}
+.foot{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:600px){.bar{position:static}.rrow{grid-template-columns:minmax(0,1fr) 3.5em}.rrow .cells,.rrow .pend{grid-column:1/-1;grid-row:2}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l)": ";font-weight:600;color:var(--mute)}.count{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:no-preference){.card{transition:border-color .2s}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Sorting the evidence in Lex Andersen's <i>Evidence</i></h1>
+    <p class="lede" id="lede">Every claim in the book, sorted into one of three bins, with the book's own sources checked and the reason for each sort.</p>
+    <div class="tally" id="tally"></div>
+    <div class="rail" id="rail" aria-label="Progress by chapter"></div>
+  </div>
+</header>
+<nav class="bar" aria-label="Filters">
+  <div class="wrap">
+    <div id="chips" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+    <select id="sec" aria-label="Chapter"><option value="">All chapters</option></select>
+    <input id="q" type="search" placeholder="Search claims and sources" aria-label="Search">
+    <span class="count" id="count"></span>
+  </div>
+</nav>
+<main class="band" style="padding-top:20px">
+  <div class="wrap ledger" id="ledger"><p class="empty">Loading claims…</p></div>
+</main>
+<footer class="band foot">
+  <div class="wrap">
+    <p id="key"></p>
+    <p>Book: <i>Evidence: A Candid Examination of Mormon Beliefs</i> by Lex Andersen (Freedom Ink Press, 2025). Page numbers refer to the print edition. Short quotations are used for review and commentary.</p>
+  </div>
+</footer>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const VC={wrong:'var(--wrong)',opinion:'var(--opinion)',consider:'var(--consider)'};
+const KC={verified:'var(--consider)',partial:'var(--opinion)',unchecked:'var(--pend)',uncited:'var(--wrong)',personal:'var(--opinion)'};
+const KL={verified:'Verified',partial:'Partly matches',unchecked:'Not yet checked',uncited:'No source given',personal:'Personal statement'};
+const st={v:'',s:'',q:''};
+try{const s=JSON.parse(localStorage.getItem('sortev')||'{}');Object.assign(st,s)}catch(e){}
+let D=null;
+
+const ledger=document.getElementById('ledger');
+const save=()=>{try{localStorage.setItem('sortev',JSON.stringify(st))}catch(e){}};
+
+function head(){
+  const C=D.claims, n=k=>C.filter(c=>c.verdict===k).length;
+  const done=D.sections.filter(s=>s.status==='sorted').length;
+  document.getElementById('lede').innerHTML=`<b>${C.length} claims sorted so far</b> across ${done} of ${D.sections.length} sections. Every claim in the book, sorted into one of three bins, with the book's own sources checked and the reason for each sort.`;
+  document.getElementById('tally').innerHTML=['wrong','opinion','consider'].map(k=>`<div class="t" style="--c:${VC[k]}"><div class="n">${n(k)}</div><div class="l">${esc(D.verdicts[k].label)}</div><div class="d">${esc(D.verdicts[k].means)}</div></div>`).join('');
+  document.getElementById('rail').innerHTML=D.sections.map(s=>{
+    const cs=C.filter(c=>c.section===s.id);
+    const vis=s.status==='sorted'?`<div class="cells">${cs.map(c=>`<span class="cell" style="--c:${VC[c.verdict]}" title="${esc(c.id+': '+D.verdicts[c.verdict].label)}"></span>`).join('')}</div>`:'<div class="pend" title="Not sorted yet"></div>';
+    return `<button class="rrow" data-s="${esc(s.id)}"><span class="rn">${esc(s.title)}</span>${vis}<span class="rc">${s.status==='sorted'?cs.length+' claims':'to come'}</span></button>`;
+  }).join('');
+  document.getElementById('chips').innerHTML=[['','All']].concat(['wrong','opinion','consider'].map(k=>[k,D.verdicts[k].label])).map(([k,l])=>`<button class="chip" data-v="${k}" aria-pressed="${st.v===k}">${k?`<i style="--c:${VC[k]}"></i>`:''}${esc(l)}</button>`).join('');
+  const sel=document.getElementById('sec');
+  sel.innerHTML='<option value="">All chapters</option>'+D.sections.filter(s=>s.status==='sorted').map(s=>`<option value="${esc(s.id)}">${esc(s.title)}</option>`).join('');
+  sel.value=st.s; document.getElementById('q').value=st.q;
+  document.getElementById('key').innerHTML='<b>Source checks:</b> '+Object.entries(D.sourceChecks).map(([k,v])=>`<span class="dot" style="--k:${KC[k]}"></span>${esc(KL[k])}: ${esc(v)}`).join(' · ');
+}
+
+function card(c){
+  const v=D.verdicts[c.verdict];
+  const rows=c.sources.map(s=>`<tr><td data-l="Source">${esc(s.cite)}</td><td class="ck" data-l="Check"><span class="dot" style="--k:${KC[s.check]}"></span>${esc(KL[s.check])}</td><td data-l="Note">${esc(s.note)}</td></tr>`).join('');
+  const ev=c.evidence.length?`<ul>${c.evidence.map(e=>`<li>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title)} <span>· ${esc(e.publisher)}</span></li>`).join('')}</ul>`:'<p><i>No outside source: sorted on the reasoning above.</i></p>';
+  return `<article class="card" id="c-${esc(c.id)}" style="--c:${VC[c.verdict]}">
+    <div class="head"><span class="pill" style="--c:${VC[c.verdict]}">${esc(v.label)}</span><span>Claim ${esc(c.id)}</span><span>p. ${esc(c.page)}</span></div>
+    <p class="claim">${esc(c.claim)}</p>
+    <p class="sum">${esc(c.summary)}</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Source the book cites</th><th>Check</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <details><summary>Why it's sorted as “${esc(v.label)}”</summary><div><p>${esc(c.why)}</p><p><b>Evidence used to sort it</b></p>${ev}</div></details>
+  </article>`;
+}
+
+function list(){
+  const q=st.q.trim().toLowerCase();
+  const C=D.claims.filter(c=>(!st.v||c.verdict===st.v)&&(!st.s||c.section===st.s)&&(!q||JSON.stringify(c).toLowerCase().includes(q)));
+  document.getElementById('count').textContent=`${C.length} of ${D.claims.length} claims`;
+  if(!C.length){ledger.innerHTML='<p class="empty">No claims match these filters.</p>';return}
+  ledger.innerHTML=D.sections.map(s=>{const cs=C.filter(c=>c.section===s.id);return cs.length?`<h2 class="sec">${esc(s.title)} <span style="color:var(--mute);font:400 15px Inter,sans-serif">pp. ${esc(s.pages)}</span></h2>`+cs.map(card).join(''):''}).join('');
+  for(const b of document.querySelectorAll('.chip'))b.setAttribute('aria-pressed',String(b.dataset.v===st.v));
+}
+
+document.addEventListener('click',e=>{
+  const ch=e.target.closest('.chip'); if(ch){st.v=ch.dataset.v;save();list();return}
+  const r=e.target.closest('.rrow'); if(r&&D.sections.find(s=>s.id===r.dataset.s)?.status==='sorted'){st.s=r.dataset.s;document.getElementById('sec').value=st.s;save();list();document.querySelector('.bar').scrollIntoView({behavior:'smooth'})}
+});
+document.getElementById('sec').addEventListener('change',e=>{st.s=e.target.value;save();list()});
+document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;save();list()});
+
+fetch('verdicts.json').then(r=>r.json()).then(d=>{D=d;head();list()}).catch(()=>{ledger.innerHTML='<p class="empty">Could not load verdicts.json.</p>'});
+}
+</script>
+</body>
+</html>
