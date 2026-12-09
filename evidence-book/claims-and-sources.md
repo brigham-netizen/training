@@ -487,7 +487,7 @@ Spotted while compiling, not from a systematic check. Each should be verified ag
 - Chapter 8, footnote 8 is a placeholder URL, not a real source.
 - Rough Stone Rolling p. 51 is cited for both Joseph's 1820s treasure digging and Fanny Alger (p. 75). Check that the page numbers are right.
 
-**Text extraction damage** (from the PDF conversion, not the author)
-- p. 152: the quoted LDS Bible Dictionary line is garbled.
-- p. 168 (9.1) and p. 334 (16.1): the opening scripture is mixed into the body text.
+**Scrambled text in the PDF itself** (overlapping text runs in the author's file, not an extraction problem; all four are repaired in `evidence-full-text.md`)
+- p. 152: the quoted LDS Bible Dictionary line ("Iksinragedl,o omr.t.h…").
+- p. 168 (9.1) and p. 334 (16.1): the opening scripture is interleaved with the first body line.
 - p. 341 (16.2): "wdeillilv er" = "will deliver."
