@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SettleSavvy for Agents</title>
+<meta name="claude:search" content="A sales landing page for real estate agents explaining the SettleSavvy Insider plan, the free Network plan, and the Move Concierge closing gift. It compares yearly lead costs before any closing as horizontal bars, then lists plan features, how it works, and questions. Teal and navy marketing page, like a SaaS pricing page for realtors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: confident recruiting page for working agents, plain talk about money
+   IDEA a closing statement: what you pay, and when you pay it
+   PICTURE a cost ledger of yearly spend before a single closing, SettleSavvy at the bottom near zero
+   COLOUR SettleSavvy teal #089a9a dominant, navy #003366 support, gold #FFA500 accent on what matters
+   TYPE Plus Jakarta Sans 800 for headings, 400/600 for text
+   LAYOUT laptop: headline band in teal across the top, ledger full width under it; phone: title, ledger, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071a2b);--ink:light-dark(#0d1f2d,#e9f3f5);--mut:light-dark(#4a5d6b,#a9bdc7);--teal:#089a9a;--teal2:light-dark(#067373,#3fc4c4);--navy:light-dark(#003366,#0b2b47);--gold:#FFA500;--card:light-dark(#f2f8f8,#0d2a3e);--line:light-dark(#d5e4e6,#1e4258)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:20px;letter-spacing:-.01em}
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+nav b{font-size:19px;margin-right:auto}
+nav a{text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent}
+.btn.gold{background:var(--gold);color:#1b1300}
+.btn.line{border-color:currentColor}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{background:var(--teal);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:18px;max-width:34em;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ledger{background:#fff;color:#0d1f2d;border-radius:14px;padding:22px clamp(16px,3vw,28px);box-shadow:0 18px 40px -24px rgba(0,30,50,.6)}
+.ledger h3{font-size:17px;margin-bottom:4px}
+.ledger small{color:#4a5d6b;font-size:13px}
+.row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) max-content;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #e3ecee;font-size:15px}
+.row:last-child{border:0}
+.track{height:18px;position:relative}
+.bar{position:absolute;inset:0 auto 0 0;background:#9fb3bd;border-radius:3px}
+.bar .lo{position:absolute;inset:0 auto 0 0;background:#5f7784;border-radius:3px}
+.row.ss .bar{background:var(--teal)}
+.row.ss b{color:#067373}
+.amt{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.row.ss .amt{color:#067373;font-weight:800}
+.ref{margin-top:14px;font-size:14px;background:rgba(255,255,255,.14);padding:10px 14px;border-radius:10px;display:none}
+.ref.on{display:block}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.plan{border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--bg);display:flex;flex-direction:column}
+.plan.ins{background:var(--navy);color:#fff;border-color:var(--navy)}
+.price{font-size:40px;font-weight:800;letter-spacing:-.02em;margin:10px 0 2px}
+.price span{font-size:16px;font-weight:600;opacity:.8}
+.plan ul{padding-left:20px;margin:16px 0 22px;flex:1}
+.plan li{margin:6px 0}
+.plan .btn{align-self:flex-start}
+.tag{align-self:flex-start;display:inline-block;background:var(--gold);color:#1b1300;font-weight:800;font-size:13px;padding:3px 10px;border-radius:999px}
+.sub{color:var(--mut);max-width:44em;margin-top:12px}
+.gift{background:var(--card)}
+.gift .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px}
+.box ol{margin:0;padding-left:22px}
+.box li{margin:8px 0}
+.box li b{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.chip{border:2px solid var(--teal2);border-radius:12px;padding:10px 14px;font-weight:600}
+.chip b{font-size:22px;display:block;color:var(--teal2)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:26px;counter-reset:s}
+.step{border-top:4px solid var(--teal);padding-top:14px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{margin:0;color:var(--mut)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:800;font-size:17px;min-height:32px}
+details p{margin:10px 0 0;color:var(--mut);max-width:60em}
+.close{background:var(--navy);color:#fff;text-align:left}
+.close .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer{font-size:13px;color:var(--mut)}
+@media(max-width:900px){.hero .wrap,.gift .wrap{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.plans,.steps{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) max-content}.track{grid-column:1/-1;order:3}nav a.hide{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar{transform-origin:left;animation:grow .9s ease-out both}@keyframes grow{from{transform:scaleX(0)}}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>SettleSavvy</b><a class="hide" href="#plans">Plans</a><a class="hide" href="#gift">Closing gift</a><a class="hide" href="#how">How it works</a><a class="btn gold js-join" href="https://settlesavvy.ai/agents">Get started</a></div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Close more relocation deals in your area this year.</h1>
+    <p class="lead">SettleSavvy sends you movers who already researched your market. You pay nothing up front on the Network plan, $50 a month as an Insider, and 25% only when a deal closes.</p>
+    <div class="cta"><a class="btn gold js-join" href="https://settlesavvy.ai/agents">Become an Insider</a><a class="btn line js-join" href="https://settlesavvy.ai/agents">Join the network free</a></div>
+    <div class="ref" id="ref"></div>
+  </div>
+  <div class="ledger" aria-label="Yearly lead cost before any closings">
+    <h3>What you pay before a single closing</h3>
+    <small>Yearly cost, range shown. Figures are illustrative, from settlesavvy.ai/agents.</small>
+    <div id="rows"></div>
+  </div>
+</div></header>
+
+<section class="band" id="plans"><div class="wrap">
+  <h2>Two ways in. Both get paid at your closing table.</h2>
+  <p class="sub">Referral fees are broker-to-broker and paid at closing, never before. Start free in the network, or claim your ZIP codes as an Insider.</p>
+  <div class="plans">
+    <article class="plan ins">
+      <span class="tag">Ads behind you</span>
+      <h3 style="margin-top:12px">Insider</h3>
+      <div class="price">$50<span> / month + 25% at close</span></div>
+      <ul>
+        <li>$1,000 of SettleSavvy ad spend in your approved market</li>
+        <li>Your face on the local ad campaign, with custom creative</li>
+        <li>Your card on the market page movers read</li>
+        <li>Focus ZIP codes held for you alone</li>
+        <li>First in line when a mover upgrades to SavvySelect</li>
+        <li>Your comments shown first on homes and areas you cover</li>
+        <li>Monthly receipt with market analytics</li>
+        <li>Move Concierge for your clients at $249</li>
+      </ul>
+      <a class="btn gold js-join" href="https://settlesavvy.ai/agents">Claim my ZIP codes</a>
+    </article>
+    <article class="plan">
+      <h3>Network</h3>
+      <div class="price">$0<span> / month + 25% at close</span></div>
+      <ul>
+        <li>Listed in the SettleSavvy agent directory</li>
+        <li>Shared focus ZIP codes</li>
+        <li>Relocation referrals in areas without an Insider</li>
+        <li>Agent dashboard, partner directory and community</li>
+        <li>Move Concierge for your clients at $299</li>
+      </ul>
+      <a class="btn line js-join" href="https://settlesavvy.ai/agents">Join free</a>
+    </article>
+  </div>
+  <p class="sub">Insider: cancel anytime, for any reason, with a money-back guarantee.</p>
+</div></section>
+
+<section class="band gift" id="gift"><div class="wrap">
+  <div>
+    <h2>The closing gift your clients will actually use.</h2>
+    <p class="sub">Skip the cutting board. Give every buyer and seller the SettleSavvy Move Concierge, and be the agent who handled the hardest week of their move.</p>
+    <div class="chips"><div class="chip"><b>$249</b>per client, Insider</div><div class="chip"><b>$299</b>per client, Network</div></div>
+    <p class="sub">Add it to your closing gift budget, or build it into your listing and buyer presentations as a reason to hire you.</p>
+  </div>
+  <div class="box">
+    <h3 style="margin-bottom:10px">What your client gets</h3>
+    <ol>
+      <li><b>Mover marketplace</b>Quotes from vetted movers, from full packing to shipment.</li>
+      <li><b>Move-out and move-in cleaning</b>Coordinated around the movers and the keys.</li>
+      <li><b>Digital move-in toolkit</b>Utility setup links, school registration, pet checklist, address-change reminders.</li>
+      <li><b>Arrival day</b>Locksmith re-key coordination and a first-night takeout guide.</li>
+      <li><b>Branded to you</b>A white-labeled move report with your name on it, a touch point long after closing.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><h3>Pick your plan</h3><p>Join the network free, or apply as an Insider for your market.</p></div>
+    <div class="step"><h3>Get matched movers</h3><p>People researching your area on SettleSavvy are introduced to you warm.</p></div>
+    <div class="step"><h3>Close the deal</h3><p>Work it like any client. The 25% referral is paid broker-to-broker at closing.</p></div>
+    <div class="step"><h3>Gift the move</h3><p>Add the Move Concierge so your client's first week goes right.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:10px">Questions agents ask</h2>
+  <details><summary>When do I pay the 25%?</summary><p>Only at closing, on either plan, broker-to-broker. If a referral doesn't close, you owe nothing on it.</p></details>
+  <details><summary>What does the $50 a month buy that the network doesn't?</summary><p>Ad spend behind you in your market, your face on the campaign, ZIP codes held for you alone, and first position when a mover picks an agent.</p></details>
+  <details><summary>Can I cancel the Insider plan?</summary><p>Yes. Cancel anytime, for any reason, with a money-back guarantee.</p></details>
+  <details><summary>Can I buy the Move Concierge for a client I found myself?</summary><p>Yes. It works as a closing gift for any client moving into or out of your market.</p></details>
+  <details><summary>Is SettleSavvy part of my client agreement?</summary><p>No. SettleSavvy is not a party to your client agreements. You keep the relationship.</p></details>
+</div></section>
+
+<section class="band close"><div class="wrap">
+  <h2>Your market has room for a few Insiders. Claim your ZIPs first.</h2>
+  <a class="btn gold js-join" href="https://settlesavvy.ai/agents">Get started</a>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p>SettleSavvy · settlesavvy.ai · On a mission to make a million moves regret-free.</p>
+  <p>Referral fees are broker-to-broker and paid at closing. SettleSavvy is not a party to your client agreements. Competitor figures are illustrative annual ranges, paid whether you close or not.</p>
+</div></footer>
+
+<script>
+{
+  const data=[
+    {n:"Ylopo, all-in",lo:16368,hi:25200},
+    {n:"Realtor.com Connections Plus",lo:2400,hi:21600},
+    {n:"Zillow Premier Agent",lo:3600,hi:12000},
+    {n:"SettleSavvy Insider",lo:600,hi:600,ss:1},
+    {n:"SettleSavvy Network",lo:0,hi:0,ss:1}
+  ];
+  const max=25200,f=v=>"$"+v.toLocaleString("en-US");
+  document.getElementById("rows").innerHTML=data.map(d=>{
+    const w=Math.max(d.hi/max*100,d.hi?1.5:.6),lw=d.hi?d.lo/d.hi*100:0;
+    const amt=d.lo===d.hi?f(d.hi):f(d.lo)+"–"+f(d.hi);
+    return `<div class="row${d.ss?" ss":""}"><b>${d.n}</b><div class="track"><div class="bar" style="width:${w}%"><div class="lo" style="width:${d.ss?0:lw}%"></div></div></div><span class="amt">${amt}</span></div>`;
+  }).join("");
+  const m=(location.hash||"").match(/^#ref-([A-Za-z0-9-]{2,30})$/);
+  if(m){
+    const code=m[1];
+    document.querySelectorAll(".js-join").forEach(a=>{a.href="https://settlesavvy.ai/agents?ref="+encodeURIComponent(code)});
+    const r=document.getElementById("ref");r.textContent="Referred by your SettleSavvy partner rep. Code: "+code;r.classList.add("on");
+  }
+}
+</script>
+</body>
+</html>
